@@ -9,6 +9,8 @@ import 'package:provider/provider.dart';
 
 import 'firebase_options.dart';
 
+#teste
+
 Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
 
